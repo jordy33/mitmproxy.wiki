@@ -22,7 +22,18 @@ pip3 install mitmproxy
 ```
 sudo mitmproxy --showhost -w out.mitm
 ```
-
+### Use proxy
+```
+Open Network preferences in the Mac
+In the active network connection click advanced
+Proxies
+Check Web proxy (Http) 👍 
+Server: 127.0.0.1 port 8080 
+```
+### Install Certificate
+```
+http://mitm.it/
+```
 ### Analyse using web
 ```
 sudo  mitmweb --mode transparent --web-port 9090 
